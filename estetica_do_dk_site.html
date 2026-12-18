@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Estética do DK em Rio Negro - PR. Lavagem automotiva e limpeza interna com cuidado em cada detalhe. Agende pelo WhatsApp.">
+  <title>Estética do DK | Rio Negro - PR</title>
+  <style>
+    :root { --gold:#d8ad45; --gold2:#f1d27b; --black:#090909; --panel:#151515; --muted:#bdbdbd; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--black); color:#fff; font-family:Arial,Helvetica,sans-serif; line-height:1.55; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1100px,92%); margin:auto; }
+    header { position:sticky; top:0; z-index:10; background:rgba(8,8,8,.94); border-bottom:1px solid #292929; backdrop-filter:blur(10px); }
+    .nav { min-height:72px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { font-weight:900; letter-spacing:1px; font-size:1.15rem; }
+    .brand span { color:var(--gold); }
+    nav { display:flex; gap:22px; color:#ddd; font-size:.93rem; }
+    nav a:hover { color:var(--gold2); }
+    .hero { min-height:590px; display:grid; align-items:center; background:
+      linear-gradient(90deg,rgba(0,0,0,.96) 0%,rgba(0,0,0,.82) 48%,rgba(0,0,0,.38) 100%),
+      url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat; }
+    .hero-inner { padding:95px 0; max-width:700px; }
+    .eyebrow { color:var(--gold2); font-weight:800; letter-spacing:3px; text-transform:uppercase; font-size:.78rem; }
+    h1 { font-size:clamp(2.6rem,7vw,5.3rem); line-height:.98; margin:18px 0; letter-spacing:-2px; }
+    h1 span { color:var(--gold); }
+    .hero p { color:#ddd; font-size:1.12rem; max-width:560px; }
+    .btn { display:inline-flex; justify-content:center; align-items:center; gap:9px; background:var(--gold); color:#111; padding:14px 22px; border-radius:7px; font-weight:900; margin-top:18px; transition:.2s; }
+    .btn:hover { background:var(--gold2); transform:translateY(-2px); }
+    section { padding:76px 0; }
+    .section-title { text-align:center; margin:0 0 12px; font-size:clamp(1.8rem,4vw,2.7rem); }
+    .section-title span { color:var(--gold); }
+    .lead { text-align:center; color:var(--muted); max-width:650px; margin:0 auto 35px; }
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; }
+    .card { background:linear-gradient(145deg,#1b1b1b,#101010); border:1px solid #303030; border-radius:12px; padding:23px; }
+    .card .icon { font-size:1.7rem; }
+    .card h3 { margin:12px 0 5px; }
+    .price { color:var(--gold2); font-size:1.55rem; font-weight:900; margin-top:12px; }
+    .about { background:#111; border-top:1px solid #242424; border-bottom:1px solid #242424; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:35px; align-items:center; }
+    .about-photo { min-height:330px; border-radius:14px; background:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85') center/cover; border:1px solid #333; }
+    .about p { color:#ccc; }
+    .contact-box { text-align:center; padding:38px 25px; border:1px solid #5c4820; background:radial-gradient(ellipse at top,#2a2110,#111 65%); border-radius:15px; }
+    .contact-box p { color:#ddd; }
+    footer { border-top:1px solid #292929; padding:25px 0; color:#aaa; font-size:.9rem; text-align:center; }
+    .float { position:fixed; right:18px; bottom:18px; z-index:20; border-radius:50px; padding:14px 18px; background:#20c767; color:#071b0e; font-weight:900; box-shadow:0 5px 24px #0009; }
+    @media(max-width:700px) {
+      nav { gap:12px; font-size:.8rem; }
+      .nav { min-height:64px; }
+      .hero { min-height:540px; background-position:58% center; }
+      .hero-inner { padding:75px 0; }
+      section { padding:58px 0; }
+      .about-grid { grid-template-columns:1fr; }
+      .about-photo { min-height:230px; }
+    }
+    @media(max-width:390px) { nav a:nth-child(2) { display:none; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">ESTÉTICA <span>DO DK</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-inner">
+      <div class="eyebrow">Rio Negro • Paraná</div>
+      <h1>SEU CARRO<br>MERECE <span>ESSE CUIDADO.</span></h1>
+      <p>Lavagem automotiva e limpeza interna com capricho em cada detalhe. Agende seu horário na Estética do DK!</p>
+      <a class="btn" href="https://wa.me/5547992782583?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Est%C3%A9tica%20do%20DK." target="_blank" rel="noopener">✆ AGENDAR PELO WHATSAPP</a>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="wrap">
+      <h2 class="section-title">NOSSOS <span>SERVIÇOS</span></h2>
+      <p class="lead">Escolha o cuidado ideal para seu veículo. Consulte disponibilidade e condições pelo WhatsApp.</p>
+      <div class="services">
+        <article class="card"><div class="icon">🚿</div><h3>Lavagem externa</h3><p>Limpeza da parte externa do veículo.</p><div class="price">R$ 30</div></article>
+        <article class="card"><div class="icon">🚘</div><h3>Lavagem completa</h3><p>Lavagem externa e limpeza interna simples.</p><div class="price">R$ 45</div></article>
+        <article class="card"><div class="icon">✨</div><h3>Lavagem + pretinho</h3><p>Lavagem com acabamento nos pneus.</p><div class="price">R$ 50</div></article>
+        <article class="card"><div class="icon">🧽</div><h3>Limpeza interna</h3><p>Aspiração e limpeza interna básica.</p><div class="price">R$ 35</div></article>
+        <article class="card"><div class="icon">🏍️</div><h3>Lavagem de moto</h3><p>Limpeza externa da motocicleta.</p><div class="price">R$ 20</div></article>
+      </div>
+      <p class="lead" style="margin-top:22px;font-size:.86rem">Preços iniciais sugeridos. Valores podem variar conforme tamanho e estado do veículo.</p>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <div class="wrap about-grid">
+      <div class="about-photo" role="img" aria-label="Veículo com acabamento brilhante após detalhamento"></div>
+      <div>
+        <div class="eyebrow">Cuidado em cada detalhe</div>
+        <h2 class="section-title" style="text-align:left">SOBRE A <span>ESTÉTICA DO DK</span></h2>
+        <p>Somos uma estética automotiva em Rio Negro – PR, com foco em atendimento cuidadoso, capricho e atenção ao seu veículo.</p>
+        <p>Trabalhamos com horário agendado para oferecer um atendimento organizado e atencioso.</p>
+        <a class="btn" href="https://wa.me/5547992782583?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank" rel="noopener">TIRAR DÚVIDAS</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap">
+      <div class="contact-box">
+        <div class="eyebrow">Vamos cuidar do seu carro?</div>
+        <h2 class="section-title">AGENDE SEU <span>HORÁRIO</span></h2>
+        <p>Fale com a Estética do DK pelo WhatsApp.</p>
+        <a class="btn" href="https://wa.me/5547992782583?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">WHATSAPP: (47) 99278-2583</a>
+        <p style="margin-bottom:0">📍 Rio Negro – PR • Atendimento com agendamento</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Estética do DK • Rio Negro – PR<br>Seu carro merece esse cuidado.</div>
+</footer>
+<a class="float" href="https://wa.me/5547992782583?text=Ol%C3%A1%21%20Quero%20agendar%20na%20Est%C3%A9tica%20do%20DK." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">WhatsApp ↗</a>
+</body>
+</html>
